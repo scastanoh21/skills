@@ -232,13 +232,15 @@ El script soporta dos modos: `single` (producto individual) y `family` (familia 
    | Link imágenes del producto |
    | Link packaging |
 
+   **Imágenes reales:** Celda destinada a contener el enlace (hipervínculo clicable) hacia la carpeta de fotos reales del producto recibido (no renders ni imágenes de marketing). En los documentos fuente, este campo suele aparecer como un hipervínculo con texto visible "Link" — se debe extraer la URL del hipervínculo (`textStyle.link.url`), no el texto visible. Si el documento fuente incluye un enlace o referencia a imágenes reales, insertarlo aquí. Si no hay dato, dejar `—`.
+
    **Link manuales:** Celda destinada a contener el enlace (hipervínculo clicable) hacia los manuales del producto (instrucciones de uso, fichas de seguridad, etc.). Si el documento fuente incluye un enlace o referencia a manuales, insertarlo aquí. Si no hay dato, dejar `—`.
 
    **Link imágenes del producto:** Celda destinada a contener el enlace (hipervínculo clicable) hacia la carpeta o repositorio de imágenes del producto (fotos de alta resolución, renders, lifestyle, etc.). Si el documento fuente incluye un enlace o referencia a imágenes, insertarlo aquí. Si no hay dato, dejar `—`.
 
    **Link packaging:** Celda destinada a contener el enlace (hipervínculo clicable) hacia la documentación o carpeta de packaging del producto (diseños de caja, etiquetas, artes finales, etc.). Si el documento fuente incluye un enlace o referencia a packaging, insertarlo aquí. Si no hay dato, dejar `—`.
 
-   Los tres campos de enlaces deben ser hipervínculos funcionales dentro del Google Doc (usar `updateTextStyle` con `link.url`), no texto plano de URLs.
+   Los cuatro campos de enlaces deben ser hipervínculos funcionales dentro del Google Doc (usar `updateTextStyle` con `link.url`), no texto plano de URLs. **IMPORTANTE:** En los documentos fuente, los enlaces suelen estar embebidos como hipervínculos en texto genérico (ej. la celda muestra "Link" pero tiene un `textStyle.link.url` con la URL real). Siempre extraer la URL del hipervínculo, no solo el texto visible de la celda.
 
    Campos adicionales del documento fuente que encajen en formato tabla (clave-valor) se añaden en una segunda tabla bajo heading "Campos adicionales".
 
